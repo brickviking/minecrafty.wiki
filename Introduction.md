@@ -14,8 +14,11 @@ Normally, this is best used from a bash4 commandline, found in most versions of 
 
 `$ minecrafty -l help`
 
+I put most of the vanilla launchers into the .minecraft/bin directory so it can be backed up to a pendrive to retain all your settings intact. The only things left out of .minecraft are the Craftland, FeedTheBeast and Technic launchers, as they each use their own directory structure. Variables in the script near the top describe where I chose to put each of those. 
 
-One more thing, and it's rather important. I put most of the vanilla launchers into the .minecraft/bin directory so it can be backed up to a pendrive to retain all your settings intact. The only things left out of .minecraft are the Craftland, FeedTheBeast and Technic launchers, as they each use their own directory structure. Variables in the script near the top describe where I chose to put each of those. To use the default launcher, I simply run:
+### Important
+
+One more thing, and it's rather important. Minecraft provides a minecraft.jar from their website. It's the launcher, it's not the actual game jar file. To download the default launcher, I simply run:
 
 `$ minecrafty -f launcher`
 
@@ -23,6 +26,8 @@ This downloads the minecraft.jar launcher, __renames it__, and puts it into _.mi
 
 `$ minecrafty -l launcher`
 
-And you have a copy of the vanilla Minecraft launcher running. As the launchers take care of keeping their revisions of Minecraft up to date, I will only directly support downloading the launchers. I cannot provide any further help for these various launchers, as they already have perfectly good websites and support structures in place.
+And you now have a copy of the vanilla Minecraft launcher running. 
+
+As the launchers take care of keeping their revisions of Minecraft up to date, I will only directly support downloading the launchers. I cannot provide any further help for these various launchers, as they already have perfectly good websites and support structures in place.
 
 Aside from that, there are no other real differences you need to know, but be aware this project is still in progress. I will seriously consider useful contributions.
