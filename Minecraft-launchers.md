@@ -21,4 +21,4 @@ Currently, I support the download of all of the launchers below:
 ### Utilities ###
 * Minecraft Version Changer (MVC) - allows you to download any version of minecraft client or server that it supports. It's a nice little tool from TunkDesign, so I thought I'd include it here. It's a neat analogue of what my script currently supports, but all wrapped up in a java GUI instead.
 
-<< Back to [Home][Home]
+Want to know what else minecrafty will do? [Look here](Other functions) for other functions this script has.
