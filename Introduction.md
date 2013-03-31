@@ -7,6 +7,7 @@ Currently, I'm not supporting mod downloads or texturepacks. In short, go to [Mi
 ## Usage
 
 Normally, this is best used from a bash4 commandline, found in most versions of Linux. This comes in various guises, such as Gnome Terminal, Konsole, or xterm. Running the script with a parameter of -h gives a quick explanation of what switches you can feed this. In addition, the -l and -f switches also have their own separate help, accessed as  -l help  or -f help. 
+
 `$ minecrafty -h`
 
 `$ minecrafty -f help`
