@@ -1,6 +1,6 @@
 ## Minecrafty - make minecraft a little bit easier to start
 
-Welcome to my little bash4 project, designed to make life for Minecrafters just a little easier. Currently everything that it's capable of is listed in the README.md that comes along for the ride with this project, but I'll re-summarize here. In effect, this program is a front end for most of the common [Minecraft launchers]. If you don't have them, this script can download them for you. Once you have them, you can start them up from here. In addition, you can download various vanilla versions of minecraft itself. 
+Welcome to my little bash4 project, designed to make life for Minecrafters just a little easier. Currently everything that it's capable of is listed in the README.md that comes along for the ride with this project, but I'll re-summarize here. In effect, this program is a front end for most of the common [Minecraft Launchers](Minecraft launchers). If you don't have them, this script can download them for you. Once you have them, you can start them up from this script. In addition, this script can download various vanilla versions of Minecraft clients and servers. 
 
 Currently, I'm not supporting mod downloads or texturepacks. In short, go to [Minecraft Forums](http://minecraftforums.net/) and look up the mods.
 
@@ -19,7 +19,7 @@ One more thing, and it's rather important. I put most of the vanilla launchers i
 
 `$ minecrafty -f launcher`
 
-This downloads the minecraft.jar launcher, and puts it into .minecraft/bin/minecraft_launcher.jar. Once it is downloaded, simply re-run the script to launch it:
+This downloads the minecraft.jar launcher, __renames it__, and puts it into _.minecraft/bin/minecraft_launcher.jar_. I needed to rename this so it didn't get clobbered by the default minecraft.jar that contains the game. Once it is downloaded, simply re-run the script to launch it:
 
 `$ minecrafty -l launcher`
 
