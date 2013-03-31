@@ -1,1 +1,1 @@
-Welcome to the minecrafty wiki!
+Welcome to the minecrafty wiki! A bit plain, I know, but everything you might need to know about it is hopefully contained in these pages. A simple summary is found in the [Introduction][Introduction] and the [launchers][Minecraft launchers] pages.
