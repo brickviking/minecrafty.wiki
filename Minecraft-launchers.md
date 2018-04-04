@@ -23,4 +23,4 @@ Currently, I support the download of all of the launchers below:
 * skmclauncher - a simple launcher with the ability to create separate configurations
 * Digiex - the first alternative launcher I was made aware of. This provides the ability to download separate minecraft versions than simply the latest available. It's what put me in mind to create minecrafty.
 
-Want to know what else minecrafty will do? [Look here](Other functions) for other functions this script has.
+Want to know what else minecrafty will do? [Look here](Other-functions) for other functions this script has.
