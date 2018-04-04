@@ -1,0 +1,3 @@
+# Requirements
+
+Of course, a bash script running on Linux can't do everything itself, especially some of the functions such as fetching Minecraft versions and launchers. I make copious use of wget and some other common tools in a normal Linux distribution. If you get "command not found" when running this, find out which program's complaining, then apt-get it (or yum, or whatever your package manager is called). More news later when I expand on this further with a full list of commands required to run this script successfully. This includes java, funnily enough.
