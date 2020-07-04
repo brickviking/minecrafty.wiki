@@ -20,13 +20,13 @@ I put most of the vanilla launchers into the .minecraft/bin directory so it can 
 
 ### Important
 
-One more thing, and it's rather important. Minecraft provides a minecraft.jar from their website. It's the launcher, it's not the actual game jar file. To download the default launcher, I simply run:
+One more thing, and it's rather important. At least for Linux, Mojang provides a Minecraft_Launcher.tar.gz from their website. It's the launcher, it's not the actual game jar file. To download the default launcher, I simply run:
 
 `$ minecrafty -f newlauncher`
 
-This downloads the minecraft.jar launcher, __renames it__, and puts it into `.minecraft/bin/minecraftlauncher.jar`. I needed to rename this so it didn't get clobbered by the default minecraft.jar that contains the game. Once it is downloaded, simply re-run the script to start the default launcher:
+This downloads the modern Minecraft GUI launcher, __renames it__, and puts it into `.minecraft/bin/Minecraft_GUI_Launcher.tar.gz`. I needed to rename this so it didn't get clobbered by the default minecraft.jar that contains the game. It then extracts the launcher file into .minecraft/minecraft-launcher, backing up the previous version of the launcher installed. Once it is downloaded, simply re-run the script to start the default launcher:
 
-`$ minecrafty `
+`$ minecrafty -l newlauncher`
 
 And you now have a copy of the vanilla Minecraft launcher running.
 
