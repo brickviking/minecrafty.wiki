@@ -12,7 +12,7 @@ Regularly used commands:
 * java (this can be either openjdk or Oracle Java's JRE)
 
 Occasionally used commands:
-* tar (Again, GNU's tar, only used to extract MultiMC)
+* tar (Again, GNU's tar, only used to extract MultiMC and the new launcher)
 * pulseaudio (pulseaudio-utils package, we need padsp and pasuspend )
 
 Commands for obsolete launchers:
