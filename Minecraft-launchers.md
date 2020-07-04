@@ -6,7 +6,8 @@ Currently, I support the download of all of the launchers below:
 
 ### Vanilla launchers ###
 
-* Launcher - simply the default minecraft.jar launcher, available from the minecraft download page.
+* Launcher - simply the original default minecraft.jar launcher, previously available from the minecraft download page. I'm not sure where you can get this now.
+* Newlauncher - the modern launcher that Minecraft uses now (as of 2018).
 * MagicLauncher - like skmclauncher, this has  the ability to create separate configurations.
 * MultiMC - allows you to patch jars, create separate configurations, and run with more memory, much like other launchers in its class.
 
